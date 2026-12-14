@@ -1,0 +1,331 @@
+[
+  {
+    "name": "practice",
+    "source_id": "deut5141",
+    "kind": "melody",
+    "title": null,
+    "mode": "major",
+    "n_events": 28,
+    "boundaries": [
+      7,
+      15,
+      22
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/variant/deut5141.krn",
+    "videos": {
+      "original": "practice_original.mp4",
+      "flat": "practice_flat.mp4",
+      "norest": "practice_norest.mp4"
+    },
+    "seconds": {
+      "original": 9.6,
+      "flat": 17.4,
+      "norest": 16.8
+    }
+  },
+  {
+    "name": "song01",
+    "source_id": "deut473",
+    "kind": "melody",
+    "title": null,
+    "mode": "major",
+    "n_events": 29,
+    "boundaries": [
+      6,
+      13,
+      21
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/fink/deut473.krn",
+    "videos": {
+      "original": "song01_original.mp4",
+      "flat": "song01_flat.mp4",
+      "norest": "song01_norest.mp4"
+    },
+    "seconds": {
+      "original": 14.4,
+      "flat": 18.6,
+      "norest": 17.4
+    }
+  },
+  {
+    "name": "song02",
+    "source_id": "deut1267",
+    "kind": "melody",
+    "title": null,
+    "mode": "major",
+    "n_events": 43,
+    "boundaries": [
+      9,
+      14,
+      24,
+      34
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/erk/deut1267.krn",
+    "videos": {
+      "original": "song02_original.mp4",
+      "flat": "song02_flat.mp4",
+      "norest": "song02_norest.mp4"
+    },
+    "seconds": {
+      "original": 24.0,
+      "flat": 27.6,
+      "norest": 25.8
+    }
+  },
+  {
+    "name": "song03",
+    "source_id": "oestr073",
+    "kind": "melody",
+    "title": null,
+    "mode": "major",
+    "n_events": 30,
+    "boundaries": [
+      8,
+      15,
+      23
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/oesterrh/oestr073.krn",
+    "videos": {
+      "original": "song03_original.mp4",
+      "flat": "song03_flat.mp4",
+      "norest": "song03_norest.mp4"
+    },
+    "seconds": {
+      "original": 14.4,
+      "flat": 19.2,
+      "norest": 18.0
+    }
+  },
+  {
+    "name": "song04",
+    "source_id": "natmn099",
+    "kind": "melody",
+    "title": null,
+    "mode": "major",
+    "n_events": 33,
+    "boundaries": [
+      5,
+      12,
+      18,
+      25
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/asia/china/natmin/natmn099.krn",
+    "videos": {
+      "original": "song04_original.mp4",
+      "flat": "song04_flat.mp4",
+      "norest": "song04_norest.mp4"
+    },
+    "seconds": {
+      "original": 15.3,
+      "flat": 22.2,
+      "norest": 19.8
+    }
+  },
+  {
+    "name": "song05",
+    "source_id": "deut3099",
+    "kind": "melody",
+    "title": null,
+    "mode": "major",
+    "n_events": 36,
+    "boundaries": [
+      8,
+      16,
+      26
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/ballad/deut3099.krn",
+    "videos": {
+      "original": "song05_original.mp4",
+      "flat": "song05_flat.mp4",
+      "norest": "song05_norest.mp4"
+    },
+    "seconds": {
+      "original": 14.4,
+      "flat": 22.8,
+      "norest": 21.6
+    }
+  },
+  {
+    "name": "song06",
+    "source_id": "deut4151",
+    "kind": "melody",
+    "title": null,
+    "mode": "minor",
+    "n_events": 39,
+    "boundaries": [
+      8,
+      18,
+      29
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/altdeu2/deut4151.krn",
+    "videos": {
+      "original": "song06_original.mp4",
+      "flat": "song06_flat.mp4",
+      "norest": "song06_norest.mp4"
+    },
+    "seconds": {
+      "original": 38.4,
+      "flat": 25.2,
+      "norest": 23.4
+    }
+  },
+  {
+    "name": "song07",
+    "source_id": "deut4274",
+    "kind": "melody",
+    "title": null,
+    "mode": "minor",
+    "n_events": 28,
+    "boundaries": [
+      8,
+      15,
+      22
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/altdeu2/deut4274.krn",
+    "videos": {
+      "original": "song07_original.mp4",
+      "flat": "song07_flat.mp4",
+      "norest": "song07_norest.mp4"
+    },
+    "seconds": {
+      "original": 24.0,
+      "flat": 18.6,
+      "norest": 16.8
+    }
+  },
+  {
+    "name": "song08",
+    "source_id": "deut474",
+    "kind": "melody",
+    "title": null,
+    "mode": "minor",
+    "n_events": 33,
+    "boundaries": [
+      9,
+      16,
+      24
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/fink/deut474.krn",
+    "videos": {
+      "original": "song08_original.mp4",
+      "flat": "song08_flat.mp4",
+      "norest": "song08_norest.mp4"
+    },
+    "seconds": {
+      "original": 9.6,
+      "flat": 21.6,
+      "norest": 19.8
+    }
+  },
+  {
+    "name": "song09",
+    "source_id": "deut2255",
+    "kind": "melody",
+    "title": null,
+    "mode": "minor",
+    "n_events": 32,
+    "boundaries": [
+      9,
+      17,
+      24
+    ],
+    "has_rests": false,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/deutschl/erk/deut2255.krn",
+    "videos": {
+      "original": "song09_original.mp4",
+      "flat": "song09_flat.mp4",
+      "norest": "song09_norest.mp4"
+    },
+    "seconds": {
+      "original": 28.8,
+      "flat": 19.2,
+      "norest": 19.2
+    }
+  },
+  {
+    "name": "song10",
+    "source_id": "neder072",
+    "kind": "melody",
+    "title": null,
+    "mode": "minor",
+    "n_events": 31,
+    "boundaries": [
+      7,
+      15,
+      22
+    ],
+    "has_rests": true,
+    "source_url": "https://github.com/ccarh/essen-folksong-collection/blob/main/europa/nederlan/neder072.krn",
+    "videos": {
+      "original": "song10_original.mp4",
+      "flat": "song10_flat.mp4",
+      "norest": "song10_norest.mp4"
+    },
+    "seconds": {
+      "original": 14.4,
+      "flat": 19.2,
+      "norest": 18.6
+    }
+  },
+  {
+    "name": "song11",
+    "source_id": "BWV67.7",
+    "kind": "chorale",
+    "title": null,
+    "mode": "major",
+    "n_events": 38,
+    "boundaries": [
+      9,
+      16,
+      26
+    ],
+    "has_rests": false,
+    "source_url": "https://github.com/cuthbertLab/music21/blob/master/music21/corpus/bach/bwv67.7.mxl",
+    "videos": {
+      "original": "song11_original.mp4",
+      "flat": "song11_flat.mp4",
+      "norest": "song11_norest.mp4"
+    },
+    "seconds": {
+      "original": 21.6,
+      "flat": 22.8,
+      "norest": 22.8
+    }
+  },
+  {
+    "name": "song12",
+    "source_id": "BWV255",
+    "kind": "chorale",
+    "title": null,
+    "mode": "major",
+    "n_events": 44,
+    "boundaries": [
+      5,
+      11,
+      23,
+      27,
+      33
+    ],
+    "has_rests": false,
+    "source_url": "https://github.com/cuthbertLab/music21/blob/master/music21/corpus/bach/bwv255.mxl",
+    "videos": {
+      "original": "song12_original.mp4",
+      "flat": "song12_flat.mp4",
+      "norest": "song12_norest.mp4"
+    },
+    "seconds": {
+      "original": 19.2,
+      "flat": 26.4,
+      "norest": 26.4
+    }
+  }
+]
